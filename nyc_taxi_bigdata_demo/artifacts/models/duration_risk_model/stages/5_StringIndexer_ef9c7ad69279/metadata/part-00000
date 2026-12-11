@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.StringIndexerModel","timestamp":1796285017909,"sparkVersion":"3.5.3","uid":"StringIndexer_ef9c7ad69279","paramMap":{"handleInvalid":"keep","outputCol":"is_weekend_idx","inputCol":"is_weekend"},"defaultParamMap":{"handleInvalid":"error","stringOrderType":"frequencyDesc","outputCol":"StringIndexer_ef9c7ad69279__output"}}

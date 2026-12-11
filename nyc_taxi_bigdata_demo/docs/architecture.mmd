@@ -1,0 +1,10 @@
+flowchart LR
+    A[NYC TLC Parquet files] --> B[Apache Spark ingestion]
+    W[Optional weather data] --> B
+    B --> C[Cleaning and feature engineering]
+    C --> D[Trip features and demand features]
+    D --> E[Spark MLlib models]
+    E --> F[MLflow tracking]
+    E --> G[FastAPI prediction service]
+    G --> H[Streamlit live dashboard]
+

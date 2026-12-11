@@ -1,0 +1,19 @@
+{
+  "run_id": "75b884c80a584298a4239fa6afa8d2ef",
+  "experiment": "NYC-Taxi-End-to-End-Demo",
+  "demand": {
+    "model": "demand_regression",
+    "rmse": 1.3799891152708814,
+    "mae": 1.0878052585911762,
+    "r2": 0.6796604419882539,
+    "train_rows": 4043,
+    "test_rows": 959
+  },
+  "duration_risk": {
+    "model": "duration_risk_classification",
+    "accuracy": 0.9234398590840464,
+    "auc": 0.9592892336215578,
+    "train_rows": 64104,
+    "test_rows": 15896
+  }
+}

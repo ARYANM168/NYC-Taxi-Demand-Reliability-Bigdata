@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.StringIndexerModel","timestamp":1796284980515,"sparkVersion":"3.5.3","uid":"StringIndexer_53a2a6735b7a","paramMap":{"inputCol":"hour_of_day","outputCol":"hour_of_day_idx","handleInvalid":"keep"},"defaultParamMap":{"outputCol":"StringIndexer_53a2a6735b7a__output","handleInvalid":"error","stringOrderType":"frequencyDesc"}}

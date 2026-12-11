@@ -1,0 +1,7 @@
+{
+  "model": "duration_risk_classification",
+  "accuracy": 0.9234398590840464,
+  "auc": 0.9592892336215578,
+  "train_rows": 64104,
+  "test_rows": 15896
+}

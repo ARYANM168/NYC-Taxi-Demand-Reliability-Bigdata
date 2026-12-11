@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.StringIndexerModel","timestamp":1796284979527,"sparkVersion":"3.5.3","uid":"StringIndexer_92c7635ded79","paramMap":{"inputCol":"pickup_zone","handleInvalid":"keep","outputCol":"pickup_zone_idx"},"defaultParamMap":{"stringOrderType":"frequencyDesc","handleInvalid":"error","outputCol":"StringIndexer_92c7635ded79__output"}}
